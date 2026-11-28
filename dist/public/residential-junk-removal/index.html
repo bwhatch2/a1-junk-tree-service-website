@@ -435,6 +435,40 @@
     gap: 1rem;
   }
 }
+
+/* Three-photo service row: same photo size as job photo pairs, three across. */
+.before-after-pair.job-photo-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  max-width: 672px;
+  gap: 1rem;
+  margin: 2rem auto;
+  align-items: start;
+}
+.before-after-pair.job-photo-trio .ba-image-container {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.before-after-pair.job-photo-trio .ba-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.before-after-pair.job-photo-trio .ba-caption {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .before-after-pair.job-photo-trio {
+    max-width: 20rem;
+    margin: 2rem auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -519,10 +553,18 @@
 <section class="py-16 lg:py-20"><div class="container"><div class="max-w-3xl mx-auto"><div class="prose prose-lg max-w-none text-gray-700">
 <p>Stuff piles up. The garage hasn't had a car in it for three years. The basement looks like a storage unit. The kids moved out and left half their childhood behind. <strong>A1 Junk Removal and Tree Service</strong> provides residential junk removal across the Omaha metro for homeowners who are ready to take their space back. We come to your house, haul out whatever you point at, and leave the place looking like you actually live there instead of running a warehouse.</p>
 <p>Our crew works in neighborhoods across Millard, Bellevue, and West Omaha every single day. We've cleared out everything from a single couch to an entire house full of stuff that hadn't been touched in twenty years. The job is the same every time — we show up, we work hard, we load the truck, and we're gone. No drama, no hidden fees, no leaving a mess behind.</p>
-<div class="before-after-pair ba-single job-photo-pair">
+<div class="before-after-pair job-photo-trio">
 <div class="ba-image-container">
-<img alt="Before and after side yard junk removal with pallets, furniture, and debris hauled away by A1 Junk Removal in Omaha, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1778424302/01_collage_Yard_Cleanup_and_Debris_Hauling_Bennington_p5p6u5.jpg" width="432" height="288" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1778424302/01_collage_Yard_Cleanup_and_Debris_Hauling_Bennington_p5p6u5.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1778424302/01_collage_Yard_Cleanup_and_Debris_Hauling_Bennington_p5p6u5.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1778424302/01_collage_Yard_Cleanup_and_Debris_Hauling_Bennington_p5p6u5.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1778424302/01_collage_Yard_Cleanup_and_Debris_Hauling_Bennington_p5p6u5.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 222px"/>
-<p class="ba-caption">Residential junk removal and yard debris hauling — Omaha</p>
+<img class="job-photo-image" alt="Loaded trailer outside a home during residential junk removal and clutter cleanup by A1 Junk Removal and Tree Service in Papillion, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900941/residential-junk-removal-clutter-cleanup-papillion_bhbs2a.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795900941/residential-junk-removal-clutter-cleanup-papillion_bhbs2a.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900941/residential-junk-removal-clutter-cleanup-papillion_bhbs2a.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795900941/residential-junk-removal-clutter-cleanup-papillion_bhbs2a.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795900941/residential-junk-removal-clutter-cleanup-papillion_bhbs2a.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 213px"/>
+<p class="ba-caption">Residential clutter cleanup — Papillion</p>
+</div>
+<div class="ba-image-container">
+<img class="job-photo-image" alt="Cluttered room with furniture and boxes cleared during residential junk removal and haul away by A1 Junk Removal and Tree Service in Gretna, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900941/residential-junk-removal-haul-away-gretna_gb56p7.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795900941/residential-junk-removal-haul-away-gretna_gb56p7.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900941/residential-junk-removal-haul-away-gretna_gb56p7.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795900941/residential-junk-removal-haul-away-gretna_gb56p7.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795900941/residential-junk-removal-haul-away-gretna_gb56p7.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 213px"/>
+<p class="ba-caption">Residential junk haul away — Gretna</p>
+</div>
+<div class="ba-image-container">
+<img class="job-photo-image" alt="Furniture and debris piled at the curb during a residential property cleanout by A1 Junk Removal and Tree Service in Omaha, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900938/residential-junk-removal-property-cleanout-omaha_r9hz2v.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795900938/residential-junk-removal-property-cleanout-omaha_r9hz2v.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795900938/residential-junk-removal-property-cleanout-omaha_r9hz2v.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795900938/residential-junk-removal-property-cleanout-omaha_r9hz2v.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795900938/residential-junk-removal-property-cleanout-omaha_r9hz2v.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 213px"/>
+<p class="ba-caption">Residential property cleanout — Omaha</p>
 </div>
 </div>
 <h2 class="font-display text-2xl lg:text-3xl text-[#0A1628] font-bold mt-12 mb-6">Common Residential Junk We Remove</h2>
