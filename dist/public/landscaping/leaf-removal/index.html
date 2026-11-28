@@ -387,6 +387,40 @@
   color: #6b7280;
   font-size: 0.8125rem;
 }
+
+/* Job photo pairs: preserve complete photos, side by side on desktop. */
+.before-after-pair.job-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 448px;
+  gap: 1rem;
+  margin: 2rem auto;
+  align-items: start;
+}
+.before-after-pair.job-photo-pair .ba-image-container {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.before-after-pair.job-photo-pair .ba-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.before-after-pair.job-photo-pair .ba-caption {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .before-after-pair.job-photo-pair {
+    max-width: 20rem;
+    margin: 2rem auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -474,6 +508,16 @@
         It’s a classic Omaha scene: the crisp autumn air, the beautiful colors, and then… the endless blanket of leaves covering every square inch of your yard. For a few days, it’s beautiful. Then it becomes a chore, a mess, and a weekend-long project that nobody really wants to do. If you're in a neighborhood with lots of mature trees like Aksarben or Westside, you know exactly what I'm talking about. You spend a whole Saturday raking, and by Sunday morning, it looks like you didn’t even start.
 
 My name is Bryan, and I run A1 Junk Removal and Tree Service. We’re not some big, faceless company; we’re a local Omaha business, and we get it. You’ve got better things to do than fight with a rake and a mountain of leaf bags every weekend from October to December. That’s where we come in. We make leaf removal simple, fast, and affordable, so you can actually enjoy your fall.
+<div class="before-after-pair job-photo-pair">
+<div class="ba-image-container">
+<img class="job-photo-image" alt="Front lawn buried under fallen leaves before fall cleanup by A1 Junk Removal and Tree Service in Omaha, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895609/leaf-removal-fall-cleanup-omaha-ne-01_fclwen.jpg" width="432" height="243" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795895609/leaf-removal-fall-cleanup-omaha-ne-01_fclwen.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895609/leaf-removal-fall-cleanup-omaha-ne-01_fclwen.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795895609/leaf-removal-fall-cleanup-omaha-ne-01_fclwen.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795895609/leaf-removal-fall-cleanup-omaha-ne-01_fclwen.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Fall leaf cleanup — Omaha</p>
+</div>
+<div class="ba-image-container">
+<img class="job-photo-image" alt="Piles of fallen leaves raked along a wooden privacy fence for leaf removal by A1 Junk Removal and Tree Service in Omaha, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895610/leaf-removal-fall-cleanup-omaha-ne-02_bprcop.jpg" width="432" height="243" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795895610/leaf-removal-fall-cleanup-omaha-ne-02_bprcop.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895610/leaf-removal-fall-cleanup-omaha-ne-02_bprcop.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795895610/leaf-removal-fall-cleanup-omaha-ne-02_bprcop.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795895610/leaf-removal-fall-cleanup-omaha-ne-02_bprcop.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Leaf removal along the fence line — Omaha</p>
+</div>
+</div>
 
 <h2 class="font-display text-2xl lg:text-3xl text-[#0A1628] font-bold mt-12 mb-6">More Than Just Raking: Why A Wet, Leafy Yard is a Problem</h2>
 
