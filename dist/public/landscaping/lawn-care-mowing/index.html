@@ -451,6 +451,40 @@
     gap: 1rem;
   }
 }
+
+/* Three-photo service row: same photo size as job photo pairs, three across. */
+.before-after-pair.job-photo-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  max-width: 672px;
+  gap: 1rem;
+  margin: 2rem auto;
+  align-items: start;
+}
+.before-after-pair.job-photo-trio .ba-image-container {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+.before-after-pair.job-photo-trio .ba-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.before-after-pair.job-photo-trio .ba-caption {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  .before-after-pair.job-photo-trio {
+    max-width: 20rem;
+    margin: 2rem auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -536,7 +570,7 @@
 </div></section>
 <section class="content-section"><div class="container"><div class="content-narrow">
 <p class="text-lg text-gray-600 mb-8">Keeping your lawn looking its best in Omaha can feel like a constant battle. Between the unpredictable Nebraska weather, the surprisingly fast growth in the spring, and just the general busyness of life, finding time to mow is tough. My name is Bryan, and at A1 Junk Removal and Tree Service, we offer a straightforward, reliable lawn mowing service to take that chore off your hands.</p>
-<div class="before-after-pair job-photo-pair">
+<div class="before-after-pair job-photo-trio">
 <div class="ba-image-container">
 <img class="job-photo-image" alt="Lawn care crew, mower and equipment beside a front yard and work vehicles in Papillion, NE, with A1 Junk Removal and Tree Service." loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217633/lawn-care-mowing-crew-equipment-omaha-ne_dqogxa.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795217633/lawn-care-mowing-crew-equipment-omaha-ne_dqogxa.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217633/lawn-care-mowing-crew-equipment-omaha-ne_dqogxa.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795217633/lawn-care-mowing-crew-equipment-omaha-ne_dqogxa.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795217633/lawn-care-mowing-crew-equipment-omaha-ne_dqogxa.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
 <p class="ba-caption">Lawn care and mowing services — Papillion</p>
@@ -544,6 +578,10 @@
 <div class="ba-image-container">
 <img class="job-photo-image" alt="Green lawn with mowing stripes beside a house and patio in Blair, NE, from A1 Junk Removal and Tree Service's lawn care work." loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217633/lawn-care-mowing-striped-yard-omaha-ne_fwh07v.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795217633/lawn-care-mowing-striped-yard-omaha-ne_fwh07v.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217633/lawn-care-mowing-striped-yard-omaha-ne_fwh07v.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795217633/lawn-care-mowing-striped-yard-omaha-ne_fwh07v.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795217633/lawn-care-mowing-striped-yard-omaha-ne_fwh07v.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
 <p class="ba-caption">Lawn mowing and yard maintenance — Blair</p>
+</div>
+<div class="ba-image-container">
+<img class="job-photo-image" alt="Lawn care and mowing service by A1 Junk Removal and Tree Service in Gretna, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895611/lawn-care-mowing-service-gretna_arxga4.jpg" width="432" height="576" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795895611/lawn-care-mowing-service-gretna_arxga4.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795895611/lawn-care-mowing-service-gretna_arxga4.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795895611/lawn-care-mowing-service-gretna_arxga4.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795895611/lawn-care-mowing-service-gretna_arxga4.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 213px"/>
+<p class="ba-caption">Lawn care and mowing — Gretna</p>
 </div>
 </div>
 <h2 class="font-display text-2xl lg:text-3xl text-[#0A1628] font-bold mt-12 mb-6">More Than Just a Quick Mow – We Handle the Details</h2>
