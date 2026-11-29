@@ -405,6 +405,44 @@
     margin: 2rem auto;
   }
 }
+/* Job photo pairs: preserve complete photos, side by side on desktop. */
+.before-after-pair.job-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 448px;
+  gap: 1rem;
+  margin: 2rem auto;
+  align-items: start;
+}
+
+.before-after-pair.job-photo-pair .ba-image-container {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.before-after-pair.job-photo-pair .ba-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.before-after-pair.job-photo-pair .ba-caption {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .before-after-pair.job-photo-pair {
+    max-width: 20rem;
+    margin: 2rem auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -494,6 +532,16 @@
 <div class="service-image-section">
 <img class="job-photo-image" alt="Front-yard trees before and after trimming by A1 Junk Removal and Tree Service in Omaha, NE, with lower branches cleared." loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217640/tree-trimming-front-yard-before-after-omaha-ne_kskzkj.jpg" width="432" height="540" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795217640/tree-trimming-front-yard-before-after-omaha-ne_kskzkj.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217640/tree-trimming-front-yard-before-after-omaha-ne_kskzkj.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795217640/tree-trimming-front-yard-before-after-omaha-ne_kskzkj.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795217640/tree-trimming-front-yard-before-after-omaha-ne_kskzkj.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 222px"/>
 <p class="service-image-caption">Tree trimming and lower branch removal — Omaha</p>
+</div>
+<div class="before-after-pair job-photo-pair">
+<div class="ba-image-container">
+<img alt="Tree trimming and brush removal by A1 Junk Removal and Tree Service in Omaha, NE, with trimmed limbs loaded into an A1 dumpster trailer at the curb" height="576" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910119/tree-trimming-brush-removal-omaha_m60niq.jpg" width="432" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795910119/tree-trimming-brush-removal-omaha_m60niq.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910119/tree-trimming-brush-removal-omaha_m60niq.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795910119/tree-trimming-brush-removal-omaha_m60niq.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795910119/tree-trimming-brush-removal-omaha_m60niq.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Tree trimming and brush removal — Omaha</p>
+</div>
+<div class="ba-image-container">
+<img alt="Tree trimming and yard cleanup by A1 Junk Removal and Tree Service in Gretna, NE, with a pile of cut branches raked up on a residential lawn" height="576" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910116/tree-trimming-yard-cleanup-gretna_wnrdlm.jpg" width="432" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795910116/tree-trimming-yard-cleanup-gretna_wnrdlm.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910116/tree-trimming-yard-cleanup-gretna_wnrdlm.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795910116/tree-trimming-yard-cleanup-gretna_wnrdlm.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795910116/tree-trimming-yard-cleanup-gretna_wnrdlm.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Tree trimming and yard cleanup — Gretna</p>
+</div>
 </div>
 <h2 class="font-display text-2xl lg:text-3xl text-[#0A1628] font-bold mt-12 mb-6">What We Trim</h2>
 <div class="space-y-4 not-prose">
