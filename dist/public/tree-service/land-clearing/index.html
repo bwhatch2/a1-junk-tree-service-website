@@ -406,6 +406,44 @@
     margin: 2rem auto;
   }
 }
+/* Job photo pairs: preserve complete photos, side by side on desktop. */
+.before-after-pair.job-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: 100%;
+  max-width: 448px;
+  gap: 1rem;
+  margin: 2rem auto;
+  align-items: start;
+}
+
+.before-after-pair.job-photo-pair .ba-image-container {
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+.before-after-pair.job-photo-pair .ba-image-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.before-after-pair.job-photo-pair .ba-caption {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .before-after-pair.job-photo-pair {
+    max-width: 20rem;
+    margin: 2rem auto;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -494,6 +532,16 @@
 <div class="service-image-section">
 <img class="job-photo-image" alt="Overgrown brush and the cleared fence line before and after land clearing by A1 Junk Removal and Tree Service in Westside, NE" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217640/land-clearing-brush-removal-before-after-gretna-ne_w7pu3k.jpg" width="432" height="540" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795217640/land-clearing-brush-removal-before-after-gretna-ne_w7pu3k.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795217640/land-clearing-brush-removal-before-after-gretna-ne_w7pu3k.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795217640/land-clearing-brush-removal-before-after-gretna-ne_w7pu3k.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795217640/land-clearing-brush-removal-before-after-gretna-ne_w7pu3k.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 222px"/>
 <p class="service-image-caption">Land clearing and fence line cleanup — Westside</p>
+</div>
+<div class="before-after-pair job-photo-pair">
+<div class="ba-image-container">
+<img alt="Land clearing and brush removal by A1 Junk Removal and Tree Service in Omaha, NE, with overgrown brush cleared along a home's foundation" height="576" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910121/land-clearing-brush-removal-omaha_vbgccz.jpg" width="432" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795910121/land-clearing-brush-removal-omaha_vbgccz.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910121/land-clearing-brush-removal-omaha_vbgccz.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795910121/land-clearing-brush-removal-omaha_vbgccz.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795910121/land-clearing-brush-removal-omaha_vbgccz.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Land clearing and brush removal — Omaha</p>
+</div>
+<div class="ba-image-container">
+<img alt="Land clearing and lot cleanup haul away by A1 Junk Removal and Tree Service in Gretna, NE, with a brush-covered lot cleared back to bare ground" height="243" loading="lazy" src="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910108/land-clearing-lot-cleanup-haul-away-gretna_eq2ufl.jpg" width="432" srcset="https://res.cloudinary.com/dwq8sdbr7/image/upload/w_216,f_auto,q_auto/v1795910108/land-clearing-lot-cleanup-haul-away-gretna_eq2ufl.jpg 216w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_432,f_auto,q_auto/v1795910108/land-clearing-lot-cleanup-haul-away-gretna_eq2ufl.jpg 432w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_648,f_auto,q_auto/v1795910108/land-clearing-lot-cleanup-haul-away-gretna_eq2ufl.jpg 648w, https://res.cloudinary.com/dwq8sdbr7/image/upload/w_960,f_auto,q_auto/v1795910108/land-clearing-lot-cleanup-haul-away-gretna_eq2ufl.jpg 960w" sizes="(max-width: 351px) calc(100vw - 34px), (max-width: 768px) 318px, 214px"/>
+<p class="ba-caption">Land clearing and lot cleanup haul away — Gretna</p>
+</div>
 </div>
 <h2 class="font-display text-2xl lg:text-3xl text-[#0A1628] font-bold mt-12 mb-6">What We Clear</h2>
 <div class="space-y-4 not-prose">
