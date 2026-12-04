@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /estimate-test/
 Sitemap: https://www.a1junkandtree.com/sitemap.xml
