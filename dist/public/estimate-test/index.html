@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1" name="viewport"/>
+<title>Photo Upload Test | A1 Junk Removal and Tree Service</title>
+<meta content="noindex, nofollow" name="robots"/>
+<meta content="Internal test page for the A1 Junk Removal and Tree Service estimate form photo upload. Not part of the public site." name="description"/>
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="/assets/css/tailwind.css" rel="stylesheet"/>
+<link href="/assets/css/style.min.css?v=20260316b/" rel="stylesheet"/>
+<style>
+/* Mobile Dropdown Fix - each item on its own line */
+.mobile-dropdown-content a {
+  display: block;
+  padding: 0.375rem 1rem;
+  font-size: 0.875rem;
+}
+/* Mobile Header Estimate Button */
+.mobile-estimate-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: #E8611A;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: 'Work Sans', sans-serif;
+  white-space: nowrap;
+}
+.mobile-estimate-btn:hover {
+  background: #d4570f;
+}
+@media (min-width: 1024px) {
+  .mobile-estimate-btn {
+    display: none;
+  }
+}
+/* Simplified Nav Dropdowns */
+.nav-dropdown-simple { position: relative; }
+.nav-dropdown-simple-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.8);
+  transition: color 0.2s;
+  white-space: nowrap;
+  font-family: 'Work Sans', sans-serif;
+  cursor: pointer;
+}
+.nav-dropdown-simple-btn:hover { color: #fff; }
+.nav-dropdown-simple-btn svg { transition: transform 0.2s; }
+.nav-dropdown-simple-btn.open svg { transform: rotate(180deg); }
+.nav-simple-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  background: #fff;
+  box-shadow: 0 10px 25px -5px rgba(0,0,0,0.15);
+  border-top: 3px solid #E8611A;
+  border-radius: 0 0 6px 6px;
+  z-index: 50;
+  padding: 0.5rem 0;
+}
+.nav-simple-menu.open { display: block; }
+.nav-simple-menu a {
+  display: block;
+  padding: 0.625rem 1.25rem;
+  font-size: 0.875rem;
+  color: #374151;
+  transition: all 0.15s;
+}
+.nav-simple-menu a:hover { background: #f9fafb; color: #E8611A; }
+.skip-to-main {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: 9999;
+  padding: 0.75rem 1.5rem;
+  background: #E8611A;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-decoration: none;
+  border-radius: 0 0 6px 0;
+}
+.skip-to-main:focus {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: auto;
+  height: auto;
+  overflow: visible;
+}
+
+.social-link-header {
+  display: flex;
+  align-items: center;
+  margin-left: 0.75rem;
+}
+.social-link-header a {
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s;
+}
+.social-link-header a:hover {
+  opacity: 0.8;
+}
+.top-bar-email {
+  display: none;
+  align-items: center;
+  gap: 0.35rem;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.8rem;
+  margin-left: 0.75rem;
+  opacity: 0.9;
+  transition: opacity 0.2s;
+}
+.top-bar-email:hover {
+  opacity: 1;
+}
+@media (min-width: 768px) {
+  .top-bar-email {
+    display: flex;
+  }
+}
+.social-links-footer {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.social-links-footer a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: background 0.2s;
+}
+.social-links-footer a:hover {
+  background: #E8611A;
+}
+.social-links-footer .social-fb { color: #1877F2; }
+.social-links-footer .social-google { color: #4285F4; }
+.social-links-footer .social-yelp { color: #D32323; }
+
+/* Match the original All Services dropdown treatment without inline CSS. */
+.nav-simple-menu .nav-all-services {
+  border-top: 1px solid #e5e7eb;
+  color: #6b7280;
+  font-size: 0.8125rem;
+}
+/* Compact quotes reused verbatim from the Reviews page. */
+.customer-reviews-snippet { padding: 2rem 0; }
+.customer-reviews-title { margin: 0 0 1rem; text-align: center; color: #0A1628; font-family: 'Bebas Neue', sans-serif; font-size: 2rem; line-height: 1.1; }
+.customer-review-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; max-width: 48rem; margin: 0 auto 1rem; }
+.customer-review-card { min-width: 0; padding: 1.1rem; background: #0A1628; color: #f8fafc; border-top: 3px solid #E8611A; border-radius: 0.5rem; box-shadow: 0 10px 24px rgba(10, 22, 40, 0.12); }
+.customer-review-stars { color: #E8611A; letter-spacing: 0.1em; font-size: 1rem; line-height: 1; }
+.customer-review-card-meta { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem 0.75rem; margin: 0.55rem 0 0.65rem; }
+.customer-review-name { font-family: 'Work Sans', sans-serif; color: #fff; font-size: 1rem; font-weight: 700; }
+.customer-review-quote { margin: 0; color: #e2e8f0; font-family: 'Work Sans', sans-serif; font-size: 0.92rem; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; }
+.customer-reviews-link { display: block; width: fit-content; margin: 0 auto; color: #b94710; font-weight: 600; text-decoration: underline; text-underline-offset: 0.15em; }
+.customer-reviews-link:hover { color: #0A1628; }
+.customer-reviews-link:focus-visible { outline: 2px solid #0A1628; outline-offset: 3px; }
+@media (min-width: 768px) {
+  .customer-review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .customer-review-card { padding: 1.35rem; }
+}
+
+/* ─── Added for the estimate test page ─── */
+/* ─── Estimate test page ─── */
+.top-bar-hours { display: flex; align-items: center; gap: 0.5rem; }
+.footer-heading-spaced { margin-top: 1.5rem; }
+.mobile-svc-junk,
+.mobile-svc-demolition { color: #E8611A; font-weight: 600; }
+.mobile-svc-tree,
+.mobile-svc-landscaping { color: #7A9E7E; font-weight: 600; }
+
+.estimate-test-hero {
+  background: #0A1628;
+  padding: 2.5rem 0;
+}
+.estimate-test-badge {
+  display: inline-block;
+  background: #E8611A;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.65rem;
+  border-radius: 3px;
+  margin-bottom: 0.85rem;
+}
+.estimate-test-hero h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #fff;
+  font-size: 2.25rem;
+  line-height: 1.1;
+  margin: 0 0 0.75rem;
+}
+.estimate-test-hero p {
+  color: rgba(255,255,255,0.82);
+  max-width: 44rem;
+  margin: 0;
+  line-height: 1.6;
+}
+.estimate-test-section { padding: 3rem 0; }
+.estimate-test-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+.estimate-test-heading {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #0A1628;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 0 0 1.25rem;
+}
+.estimate-test-note {
+  color: #6b7280;
+  font-size: 0.8rem;
+  margin: 0.75rem 0 0;
+}
+
+/* ─── Photo picker ─── */
+.photo-upload {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin: 0 0 1.5rem;
+  min-width: 0;
+}
+.photo-upload-legend {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.25rem;
+  color: #0A1628;
+  padding: 0 0.5rem;
+}
+.photo-upload-help {
+  color: #6b7280;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
+}
+.photo-slot-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+}
+.photo-slot {
+  position: relative;
+  border: 1px dashed #cbd5e1;
+  border-radius: 0.5rem;
+  padding: 0.6rem;
+  background: #f9fafb;
+  text-align: center;
+  min-width: 0;
+}
+.photo-slot.has-photo { border-style: solid; border-color: #E8611A; background: #fff; }
+.photo-slot.has-error { border-color: #b91c1c; background: #fef2f2; }
+.photo-slot-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.photo-slot-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  min-height: 5.25rem;
+  cursor: pointer;
+  color: #0A1628;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.photo-slot-plus {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: #E8611A;
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+.photo-slot-input:focus-visible + .photo-slot-label {
+  outline: 2px solid #E8611A;
+  outline-offset: 2px;
+  border-radius: 0.375rem;
+}
+.photo-slot-preview { position: relative; }
+.photo-slot-image {
+  display: block;
+  width: 100%;
+  height: 6rem;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  background: #e5e7eb;
+}
+.photo-slot-remove {
+  margin-top: 0.5rem;
+  background: none;
+  border: 0;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+.photo-slot-status {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #6b7280;
+  min-height: 1.1rem;
+}
+.photo-slot-status.is-ok { color: #15803d; font-weight: 600; }
+.photo-slot-status.is-error { color: #b91c1c; font-weight: 600; }
+.photo-upload-total {
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #6b7280;
+}
+.photo-upload-total.is-error { color: #b91c1c; font-weight: 600; }
+
+/* ─── Status + results cards ─── */
+.test-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.test-card-title {
+  font-family: 'Bebas Neue', sans-serif;
+  color: #0A1628;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+.test-status-note {
+  color: #6b7280;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.test-status-note + .test-status-note { margin-top: 0.65rem; }
+.test-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  list-style: decimal;
+  color: #374151;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.test-list li { margin-bottom: 0.35rem; }
+.test-result {
+  margin-top: 2.5rem;
+  border: 1px solid #bbf7d0;
+  background: #f0fdf4;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+.test-result.is-error { border-color: #fecaca; background: #fef2f2; }
+.test-result-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: #0A1628;
+  margin: 0 0 0.75rem;
+}
+.test-result p { color: #374151; font-size: 0.9rem; line-height: 1.5; margin: 0 0 0.75rem; }
+.test-result-list { list-style: none; margin: 0 0 0.75rem; padding: 0; }
+.test-result-list li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(10, 22, 40, 0.08);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #374151;
+  word-break: break-word;
+}
+.test-result-label { font-weight: 600; color: #0A1628; margin-right: 0.35rem; }
+.test-result-photos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.test-result-photos figure {
+  width: 8rem;
+  margin: 0;
+}
+.test-result-photos img {
+  display: block;
+  width: 100%;
+  height: 6rem;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  background: #e5e7eb;
+}
+
+@media (min-width: 768px) {
+  .photo-slot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .estimate-test-hero { padding: 3rem 0; }
+  .estimate-test-hero h1 { font-size: 3rem; }
+}
+@media (min-width: 1024px) {
+  .estimate-test-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 3rem; }
+}
+</style>
+</head>
+<body><a class="skip-to-main" href="#main-content">Skip to main content</a>
+<div class="top-bar">
+<div class="container top-bar-inner">
+<div class="top-bar-left">
+<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+<span class="hide-mobile">Serving Omaha &amp; Surrounding Areas</span>
+<span class="show-mobile">Omaha &amp; Surrounding Areas</span>
+</div>
+<div class="top-bar-right">
+<div class="hide-mobile top-bar-hours">
+<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+<span>7 Days a Week</span>
+</div>
+<a class="top-bar-phone" href="tel:4026122373">
+<svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          (402) 612-2373
+        </a>
+<a class="top-bar-email" href="mailto:bryan@a1junkandtree.com"><svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> bryan@a1junkandtree.com</a>
+<span class="social-link-header"><a href="https://www.facebook.com/a1junkandtree/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877F2"/><path d="M16.67 15.13l.55-3.58h-3.44v-2.32c0-.98.48-1.94 2.02-1.94h1.57V4.17s-1.42-.24-2.78-.24c-2.84 0-4.69 1.72-4.69 4.83v2.73H7.08v3.58h2.82v8.64c.56.09 1.14.14 1.73.14s1.17-.05 1.73-.14v-8.64h2.89z" fill="#fff"/></svg></a></span>
+</div>
+</div>
+</div>
+<header class="site-header" id="site-header">
+<div class="container header-inner">
+<a class="logo" href="/">
+<span class="logo-main">A1 JUNK REMOVAL</span>
+<span class="logo-sub">&amp; TREE SERVICE</span>
+</a>
+<nav class="desktop-nav" id="desktop-nav">
+<a href="/">Home</a>
+<div class="nav-dropdown-simple">
+<button class="nav-dropdown-simple-btn" data-simplemenu="services">Services <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="nav-simple-menu" id="simple-services">
+<a href="/junk-removal/">Junk Removal</a>
+
+<a href="/tree-service/">Tree Services</a>
+<a href="/landscaping/">Landscaping</a>
+<a href="/demolition/">Demolition</a>
+<a class="nav-all-services" href="/sitemap/">All Services</a>
+</div>
+</div>
+<div class="nav-dropdown-simple">
+<button class="nav-dropdown-simple-btn" data-simplemenu="about">About Us <svg fill="none" height="14" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="m6 9 6 6 6-6"></path></svg></button>
+<div class="nav-simple-menu" id="simple-about">
+<a href="/about/">About Us</a>
+<a href="/pricing/">Pricing</a>
+<a href="/service-areas/">Service Areas</a>
+<a href="/faq/">FAQ</a>
+<a href="/photos/">Photos</a>
+<a href="/sitemap/">Sitemap</a>
+</div>
+</div>
+<a href="/reviews/">Reviews</a>
+<a href="/contact/">Contact</a>
+<a class="btn btn-orange" href="/free-estimate/">FREE ESTIMATE</a>
+</nav>
+<a class="mobile-estimate-btn" href="/free-estimate/">FREE ESTIMATE</a>
+<button aria-label="Open menu" class="mobile-menu-btn" id="mobile-menu-btn">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg>
+</button>
+</div>
+</header>
+<main>
+<div class="bg-gray-50 border-b border-gray-200"><div class="container py-3"><nav class="flex items-center gap-2 text-sm text-gray-500"><a class="hover:text-[#0A1628]" href="/">Home</a><span>/</span><span class="text-[#0A1628] font-medium">Estimate Test</span></nav></div></div>
+
+<section class="estimate-test-hero">
+<div class="container">
+<span class="estimate-test-badge">INTERNAL TEST PAGE</span>
+<h1>PHOTO UPLOAD TEST</h1>
+<p>Use this page to try the optional photo upload before it goes anywhere near the live estimate form. Submissions land in Netlify under the form name <strong>estimate-test</strong>, not with real customer requests.</p>
+</div>
+</section>
+
+<section class="estimate-test-section">
+<div class="container">
+<div class="estimate-test-grid">
+<div>
+<h2 class="estimate-test-heading">TEST THE ESTIMATE FORM</h2>
+<form action="/estimate-test/" data-netlify="true" enctype="multipart/form-data" id="estimate-test-form" method="POST" name="estimate-test" netlify-honeypot="bot-field">
+<input name="form-name" type="hidden" value="estimate-test"/>
+<p class="hidden"><label>Don't fill this out: <input name="bot-field"/></label></p>
+<div class="form-group"><label class="form-label" for="test-name">Name *</label><input class="form-input" id="test-name" name="name" required="" type="text"/></div>
+<div class="form-group"><label class="form-label" for="test-phone">Phone *</label><input class="form-input" id="test-phone" name="phone" required="" type="tel"/></div>
+<div class="form-group"><label class="form-label" for="test-email">Email *</label><input class="form-input" id="test-email" name="email" required="" type="email"/></div>
+<div class="form-group"><label class="form-label" for="test-address">Address, Location, or Area of Town</label><input class="form-input" id="test-address" name="address" type="text"/></div>
+<div class="form-group"><label class="form-label" for="test-details">Tell us about the job *</label><textarea class="form-textarea" id="test-details" name="details" placeholder="Test submission — describe anything you like." required=""></textarea></div>
+
+<fieldset class="photo-upload">
+<legend class="photo-upload-legend">Photos (optional)</legend>
+<p class="photo-upload-help">Add up to 3 photos. Each one is shrunk in your browser to fit within 1,600 pixels and saved as a JPEG, so three phone photos usually add up to about 1 MB.</p>
+<div class="photo-slot-grid">
+<div class="photo-slot" id="photo-slot-1">
+<input accept="image/*" class="photo-slot-input" id="photo-input-1" name="photo_1" type="file"/>
+<label class="photo-slot-label" for="photo-input-1" id="photo-label-1">
+<span class="photo-slot-plus" aria-hidden="true">+</span>
+<span>Add photo 1</span>
+</label>
+<div class="photo-slot-preview" id="photo-preview-1" hidden="">
+<img alt="" class="photo-slot-image" id="photo-image-1"/>
+<button class="photo-slot-remove" id="photo-remove-1" type="button">Remove</button>
+</div>
+<p class="photo-slot-status" id="photo-status-1" aria-live="polite"></p>
+</div>
+<div class="photo-slot" id="photo-slot-2">
+<input accept="image/*" class="photo-slot-input" id="photo-input-2" name="photo_2" type="file"/>
+<label class="photo-slot-label" for="photo-input-2" id="photo-label-2">
+<span class="photo-slot-plus" aria-hidden="true">+</span>
+<span>Add photo 2</span>
+</label>
+<div class="photo-slot-preview" id="photo-preview-2" hidden="">
+<img alt="" class="photo-slot-image" id="photo-image-2"/>
+<button class="photo-slot-remove" id="photo-remove-2" type="button">Remove</button>
+</div>
+<p class="photo-slot-status" id="photo-status-2" aria-live="polite"></p>
+</div>
+<div class="photo-slot" id="photo-slot-3">
+<input accept="image/*" class="photo-slot-input" id="photo-input-3" name="photo_3" type="file"/>
+<label class="photo-slot-label" for="photo-input-3" id="photo-label-3">
+<span class="photo-slot-plus" aria-hidden="true">+</span>
+<span>Add photo 3</span>
+</label>
+<div class="photo-slot-preview" id="photo-preview-3" hidden="">
+<img alt="" class="photo-slot-image" id="photo-image-3"/>
+<button class="photo-slot-remove" id="photo-remove-3" type="button">Remove</button>
+</div>
+<p class="photo-slot-status" id="photo-status-3" aria-live="polite"></p>
+</div>
+</div>
+<p class="photo-upload-total" id="photo-total" hidden=""></p>
+</fieldset>
+
+<button class="btn btn-orange btn-lg w-full" id="estimate-test-submit" type="submit">SUBMIT TEST FORM</button>
+<p class="estimate-test-note">Test page only. Nothing submitted here reaches a customer or triggers a follow-up.</p>
+</form>
+</div>
+
+<div>
+<div class="test-card">
+<h2 class="test-card-title">HOW THIS WORKS</h2>
+<p class="test-status-note">The photos are resized on the visitor's phone, then submitted along with the form. Netlify stores them with the entry, so there is no third-party account, no key, and no extra service to keep alive.</p>
+<p class="test-status-note">Netlify accepts up to 8 MB per submission and allows 30 seconds for the upload. Three resized photos stay well under both.</p>
+</div>
+
+<div class="test-card">
+<h2 class="test-card-title">HOW TO TEST</h2>
+<ol class="test-list">
+<li>Pick 1 to 3 photos. Each one is shrunk and previewed immediately.</li>
+<li>Submit the form. The panel at the bottom shows what was sent.</li>
+<li>Open Netlify → Forms → estimate-test to confirm the entry arrived with the photos attached.</li>
+<li>Try it once on a phone as well, since that is where most customers will use it.</li>
+</ol>
+</div>
+
+<div class="test-card">
+<h2 class="test-card-title">WHERE THE PHOTOS GO</h2>
+<p class="test-status-note">They sit with the form entry inside Netlify and are included in the notification email. Nothing is posted publicly and no image link is created, which keeps customer photos private.</p>
+</div>
+</div>
+</div>
+
+<div class="test-result" id="test-result" hidden=""></div>
+</div>
+</section>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div class="footer-brand">
+<a class="logo" href="/">
+<span class="logo-main">A1 JUNK REMOVAL</span>
+<span class="logo-sub">&amp; TREE SERVICE</span>
+</a>
+<p class="former-name">(formerly A1 Junk Removal of Omaha)</p>
+<p class="footer-desc">Omaha's trusted local junk removal and tree service. Serving the metro area with honest pricing and hard work since day one.</p>
+<div class="footer-contact">
+<a href="tel:4026122373"><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> (402) 612-2373</a>
+<a href="mailto:bryan@a1junkandtree.com"><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> bryan@a1junkandtree.com</a>
+<span><svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> Open 7 Days a Week</span>
+</div>
+<div class="social-links-footer">
+<a class="social-fb" href="https://www.facebook.com/a1junkandtree/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+<a class="social-google" href="https://share.google/Kot55lE4g1VE2dxmq" target="_blank" rel="noopener noreferrer" aria-label="Google"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></a>
+<a class="social-yelp" href="https://www.yelp.com/biz/a1-junk-removal-and-tree-service-omaha" target="_blank" rel="noopener noreferrer" aria-label="Yelp"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.16 12.594l-4.995 1.433c-.96.276-1.74-.8-1.176-1.63l2.905-4.308c.564-.83 1.956-.54 2.1.44l.6 4.073c.072.49-.18.912-.434.992zm-3.75 5.676l-4.15-2.633c-.84-.534-.612-1.87.344-2.02l4.946-.78c.956-.15 1.596 1.09.964 1.87l-1.79 2.77c-.316.49-.84.63-1.314.793zm-8.166-2.078l1.58-4.883c.318-.984 1.698-.9 2.084.127l1.992 5.296c.386 1.027-.74 1.92-1.698 1.346l-3.572-2.14c-.48-.288-.578-.77-.386-.746zm-1.2-7.394l3.96 3.403c.72.62.24 1.83-.726 1.83H5.31c-.966 0-1.398-1.29-.65-1.95l2.384-3.283c.374-.33.748-.33 1 0zm5.49-6.472l.6 5.28c.108.96-.984 1.53-1.65.864L7.6 4.668c-.666-.666-.12-1.848.822-1.848h3.312c.51 0 .87.306.8.506z"/></svg></a>
+</div>
+</div>
+<div class="footer-col">
+<h3 class="footer-heading footer-heading-orange">JUNK REMOVAL</h3>
+<ul>
+<li><a href="/residential-junk-removal/">Residential Junk Removal</a></li>
+<li><a href="/commercial-junk-removal/">Commercial Junk Removal</a></li>
+<li><a href="/same-day-junk-pickup/">Same-Day Junk Pickup</a></li>
+<li><a href="/bulk-trash-pickup/">Bulk Trash Pickup</a></li>
+<li><a href="/trash-hauling/">Garbage &amp; Trash Hauling</a></li>
+<li><a href="/property-cleanouts/">Property Cleanout Services</a></li>
+<li><a href="/estate-cleanouts/">Estate Cleanout Services</a></li>
+<li><a href="/foreclosure-cleanouts/">Foreclosure Cleanouts</a></li>
+<li><a href="/flood-damage-cleanup/">Flood Damage Cleanup</a></li>
+<li><a class="footer-view-all" href="/sitemap/">View All Services →</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3 class="footer-heading footer-heading-green">TREE SERVICE</h3>
+<ul>
+<li><a href="/tree-service/tree-removal/">Professional Tree Removal</a></li>
+<li><a href="/tree-service/tree-trimming/">Expert Tree Trimming</a></li>
+<li><a href="/tree-service/">All Tree Services</a></li>
+<li><a href="/tree-service/emergency-tree-service/">Emergency Tree Service</a></li>
+<li><a href="/tree-service/land-clearing/">Land Clearing</a></li>
+<li><a href="/tree-service/shrub-hedge-trimming/">Shrub &amp; Hedge Trimming</a></li>
+</ul>
+<h3 class="footer-heading footer-heading-green footer-heading-spaced">LANDSCAPING</h3>
+<ul>
+<li><a href="/landscaping/lawn-care-mowing/">Lawn Care &amp; Mowing</a></li>
+<li><a href="/landscaping/lawn-maintenance/">Lawn Maintenance</a></li>
+<li><a href="/landscaping/mulching/">Mulching</a></li>
+<li><a href="/landscaping/leaf-removal/">Leaf Removal</a></li>
+<li><a href="/landscaping/seasonal-cleanup/">Seasonal Cleanup</a></li>
+<li><a class="footer-view-all-green" href="/landscaping/">View All Landscaping →</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h3 class="footer-heading">QUICK LINKS</h3>
+<ul>
+<li><a href="/free-estimate/">Free Estimate</a></li>
+<li><a href="/service-areas/">Service Areas</a></li>
+<li><a href="/reviews/">Reviews</a></li>
+<li><a href="/photos/">Photos</a></li>
+<li><a href="/about/">About Us</a></li>
+<li><a href="/pricing/">Pricing</a></li>
+<li><a href="/faq/">FAQ</a></li>
+<li><a href="/sitemap/">Sitemap</a></li>
+<li><a href="/help-wanted/">Help Wanted</a></li>
+<li><a href="/contact/">Contact Us</a></li>
+</ul>
+<h3 class="footer-heading footer-heading-spaced">SERVICE AREAS</h3>
+<div class="footer-areas">
+<a href="/service-areas/">Omaha</a>
+<a href="/service-areas/">Bellevue</a>
+<a href="/service-areas/">Papillion</a>
+<a href="/service-areas/">La Vista</a>
+<a href="/service-areas/">Ralston</a>
+<a href="/service-areas/">Elkhorn</a>
+<a href="/service-areas/">Gretna</a>
+<a href="/service-areas/">Bennington</a>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container footer-bottom-inner">
+<p>© 2026 A1 Junk Removal and Tree Service. All rights reserved.</p>
+<div class="footer-legal">
+
+
+</div>
+</div>
+</div>
+</footer>
+
+
+<script defer="" src="/assets/js/main.min.js"></script>
+
+<!-- New nav dropdown JS for simplified Services/About Us menus -->
+<script>
+(function(){
+  // Simple dropdown click handlers
+  var simpleBtns = document.querySelectorAll('.nav-dropdown-simple-btn');
+  var simpleMenus = document.querySelectorAll('.nav-simple-menu');
+
+  function closeAllSimple(){
+    simpleMenus.forEach(function(m){ m.classList.remove('open'); });
+    simpleBtns.forEach(function(b){ b.classList.remove('open'); });
+  }
+
+  simpleBtns.forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.stopPropagation();
+      var menuId = 'simple-' + btn.getAttribute('data-simplemenu');
+      var menu = document.getElementById(menuId);
+      var wasOpen = menu && menu.classList.contains('open');
+      closeAllSimple();
+      if(!wasOpen && menu){
+        menu.classList.add('open');
+        btn.classList.add('open');
+      }
+    });
+  });
+
+  document.addEventListener('click', function(e){
+    var inside = false;
+    simpleMenus.forEach(function(m){ if(m.contains(e.target)) inside = true; });
+    if(!inside) closeAllSimple();
+  });
+})();
+</script>
+<div id="mobile-menu" class="mobile-menu">
+  <div class="mobile-menu-header">
+    <span>A1 JUNK REMOVAL</span>
+    <button id="mobile-menu-close" aria-label="Close menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu-nav">
+    <a href="/">Home</a>
+
+    <div class="mobile-dropdown">
+      <button>Services <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></button>
+      <div class="mobile-dropdown-content">
+        <a href="/junk-removal/" class="mobile-svc-link mobile-svc-junk">Junk Removal</a>
+        <a href="/tree-service/" class="mobile-svc-link mobile-svc-tree">Tree Services</a>
+        <a href="/landscaping/" class="mobile-svc-link mobile-svc-landscaping">Landscaping</a>
+        <a href="/demolition/" class="mobile-svc-link mobile-svc-demolition">Demolition</a>
+      </div>
+    </div>
+
+    <div class="mobile-dropdown">
+      <button>About Us <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></button>
+      <div class="mobile-dropdown-content">
+        <a href="/about/" class="mobile-svc-link">About Us</a>
+        <a href="/pricing/" class="mobile-svc-link">Pricing</a>
+        <a href="/service-areas/" class="mobile-svc-link">Service Areas</a>
+        <a href="/faq/" class="mobile-svc-link">FAQ</a>
+        <a href="/photos/" class="mobile-svc-link">Photos</a>
+        <a href="/sitemap/" class="mobile-svc-link">Sitemap</a>
+      </div>
+    </div>
+
+    <a href="/reviews/">Reviews</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <div class="mobile-menu-ctas">
+    <a href="tel:4026122373" class="btn btn-orange">CALL (402) 612-2373</a>
+    <a href="/free-estimate/" class="btn btn-outline-white">FREE ESTIMATE</a>
+  </div>
+</div>
+
+<div class="mobile-sticky-cta" id="mobile-sticky-cta">
+<a class="btn btn-orange" href="tel:4026122373">
+<svg fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      CALL NOW
+    </a>
+<a class="btn btn-outline-white" href="/free-estimate/">FREE ESTIMATE</a>
+</div>
+</main>
+<script>
+(function () {
+  'use strict';
+
+  var MAX_DIM = 1600;
+  var JPEG_QUALITY = 0.8;
+  var MAX_REQUEST_BYTES = 8 * 1024 * 1024; // Netlify's limit per form submission
+  var SAFE_TOTAL_BYTES = MAX_REQUEST_BYTES - 512 * 1024; // leave room for the text fields
+
+  var form = document.getElementById('estimate-test-form');
+  var submitBtn = document.getElementById('estimate-test-submit');
+  var resultBox = document.getElementById('test-result');
+  var totalNote = document.getElementById('photo-total');
+  var slots = [];
+  var busy = 0;
+
+  /* ─── Helpers ─── */
+  function formatSize(bytes) {
+    if (bytes < 1024 * 1024) return Math.max(1, Math.round(bytes / 1024)) + ' KB';
+    return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+  }
+
+  function loadImageElement(file) {
+    return new Promise(function (resolve, reject) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        URL.revokeObjectURL(url);
+        resolve(img);
+      };
+      img.onerror = function () {
+        URL.revokeObjectURL(url);
+        reject(new Error('That file could not be read as an image.'));
+      };
+      img.src = url;
+    });
+  }
+
+  function loadSource(file) {
+    if (window.createImageBitmap) {
+      return createImageBitmap(file, { imageOrientation: 'from-image' })
+        .catch(function () {
+          return createImageBitmap(file);
+        })
+        .catch(function () {
+          return loadImageElement(file);
+        });
+    }
+    return loadImageElement(file);
+  }
+
+  function compressPhoto(file) {
+    return loadSource(file).then(function (source) {
+      var width = source.width;
+      var height = source.height;
+      if (!width || !height) {
+        throw new Error('That file could not be read as an image.');
+      }
+      var scale = Math.min(1, MAX_DIM / Math.max(width, height));
+      var outWidth = Math.max(1, Math.round(width * scale));
+      var outHeight = Math.max(1, Math.round(height * scale));
+      var canvas = document.createElement('canvas');
+      canvas.width = outWidth;
+      canvas.height = outHeight;
+      var ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, outWidth, outHeight);
+      ctx.drawImage(source, 0, 0, outWidth, outHeight);
+      if (source.close) source.close();
+
+      return new Promise(function (resolve, reject) {
+        canvas.toBlob(function (blob) {
+          if (!blob) {
+            reject(new Error('The photo could not be resized.'));
+            return;
+          }
+          resolve({ blob: blob, width: outWidth, height: outHeight });
+        }, 'image/jpeg', JPEG_QUALITY);
+      });
+    });
+  }
+
+  /* Replace the file the browser would submit with the resized version. */
+  function replaceFileInput(input, blob, index) {
+    var name = 'photo-' + index + '.jpg';
+    if (typeof DataTransfer === 'undefined') {
+      return false;
+    }
+    try {
+      var transfer = new DataTransfer();
+      transfer.items.add(new File([blob], name, { type: 'image/jpeg' }));
+      input.files = transfer.files;
+      return true;
+    } catch (err) {
+      return false;
+    }
+  }
+
+  function totalBytes() {
+    return slots.reduce(function (sum, slot) {
+      return sum + (slot.readySize || 0);
+    }, 0);
+  }
+
+  function updateTotal() {
+    var total = totalBytes();
+    var count = slots.filter(function (slot) { return slot.readySize > 0; }).length;
+    if (!count) {
+      totalNote.hidden = true;
+      totalNote.textContent = '';
+      return;
+    }
+    totalNote.hidden = false;
+    totalNote.textContent = count + ' photo' + (count === 1 ? '' : 's') + ' ready — ' + formatSize(total) + ' of the 8 MB Netlify allows per submission.';
+    totalNote.className = 'photo-upload-total' + (total > SAFE_TOTAL_BYTES ? ' is-error' : '');
+  }
+
+  function updateSubmitState() {
+    if (busy > 0) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'PREPARING PHOTOS…';
+    } else {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'SUBMIT TEST FORM';
+    }
+  }
+
+  /* ─── Photo slots ─── */
+  function setupSlot(index) {
+    var input = document.getElementById('photo-input-' + index);
+    var slotEl = document.getElementById('photo-slot-' + index);
+    var label = document.getElementById('photo-label-' + index);
+    var preview = document.getElementById('photo-preview-' + index);
+    var image = document.getElementById('photo-image-' + index);
+    var status = document.getElementById('photo-status-' + index);
+    var remove = document.getElementById('photo-remove-' + index);
+    var state = { readySize: 0, objectUrl: '', input: input, setStatus: setStatus, reset: reset };
+
+    function setStatus(text, kind) {
+      status.textContent = text || '';
+      status.className = 'photo-slot-status' + (kind ? ' is-' + kind : '');
+    }
+
+    function reset() {
+      if (state.objectUrl) {
+        URL.revokeObjectURL(state.objectUrl);
+        state.objectUrl = '';
+      }
+      state.readySize = 0;
+      input.value = '';
+      image.removeAttribute('src');
+      image.alt = '';
+      preview.hidden = true;
+      label.hidden = false;
+      slotEl.className = 'photo-slot';
+      setStatus('');
+      updateTotal();
+    }
+
+    input.addEventListener('change', function () {
+      var file = input.files && input.files[0];
+      if (!file) return;
+
+      if (!/^image\//.test(file.type)) {
+        setStatus('Please choose an image file.', 'error');
+        input.value = '';
+        return;
+      }
+
+      busy += 1;
+      updateSubmitState();
+      slotEl.className = 'photo-slot';
+      preview.hidden = true;
+      setStatus('Resizing photo…');
+
+      compressPhoto(file)
+        .then(function (result) {
+          var replaced = replaceFileInput(input, result.blob, index);
+          if (!replaced) {
+            throw new Error('This browser could not prepare the photo. Try a different browser or a smaller photo.');
+          }
+
+          if (state.objectUrl) URL.revokeObjectURL(state.objectUrl);
+          state.objectUrl = URL.createObjectURL(result.blob);
+          state.readySize = result.blob.size;
+
+          image.src = state.objectUrl;
+          image.alt = 'Preview of photo ' + index;
+          preview.hidden = false;
+          label.hidden = true;
+          slotEl.className = 'photo-slot has-photo';
+          setStatus('Ready — ' + formatSize(result.blob.size) + ' (' + result.width + ' × ' + result.height + ')', 'ok');
+          updateTotal();
+        })
+        .catch(function (error) {
+          input.value = '';
+          state.readySize = 0;
+          slotEl.className = 'photo-slot has-error';
+          setStatus(error.message || 'That photo could not be prepared.', 'error');
+          updateTotal();
+        })
+        .then(function () {
+          busy -= 1;
+          updateSubmitState();
+        });
+    });
+
+    remove.addEventListener('click', reset);
+    slots.push(state);
+    return state;
+  }
+
+  [1, 2, 3].forEach(setupSlot);
+
+  /* ─── Result panel ─── */
+  function scrollToResult() {
+    resultBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function showError(message) {
+    resultBox.hidden = false;
+    resultBox.className = 'test-result is-error';
+    resultBox.innerHTML = '';
+    var title = document.createElement('h2');
+    title.className = 'test-result-title';
+    title.textContent = 'SOMETHING WENT WRONG';
+    resultBox.appendChild(title);
+    var text = document.createElement('p');
+    text.textContent = message;
+    resultBox.appendChild(text);
+    scrollToResult();
+  }
+
+  function showSubmitted() {
+    resultBox.hidden = false;
+    resultBox.className = 'test-result';
+    resultBox.innerHTML = '';
+
+    var title = document.createElement('h2');
+    title.className = 'test-result-title';
+    title.textContent = 'TEST SUBMISSION SENT';
+    resultBox.appendChild(title);
+
+    var lead = document.createElement('p');
+    lead.textContent = 'Netlify accepted the form. Open Netlify → Forms → estimate-test to confirm the entry arrived, then check that each photo is listed with the submission.';
+    resultBox.appendChild(lead);
+
+    var list = document.createElement('ul');
+    list.className = 'test-result-list';
+    ['name', 'phone', 'email', 'address', 'details'].forEach(function (field) {
+      var value = form.elements[field] ? form.elements[field].value : '';
+      var item = document.createElement('li');
+      var label = document.createElement('span');
+      label.className = 'test-result-label';
+      label.textContent = field + ':';
+      item.appendChild(label);
+      item.appendChild(document.createTextNode(value || '(empty)'));
+      list.appendChild(item);
+    });
+    resultBox.appendChild(list);
+
+    var photos = slots.filter(function (slot) {
+      return slot.input.files && slot.input.files.length;
+    });
+
+    var photoHeading = document.createElement('p');
+    photoHeading.className = 'test-result-label';
+    photoHeading.textContent = photos.length ? photos.length + ' photo(s) attached:' : 'No photos were attached to this test.';
+    resultBox.appendChild(photoHeading);
+
+    if (photos.length) {
+      var grid = document.createElement('div');
+      grid.className = 'test-result-photos';
+      photos.forEach(function (slot) {
+        var figure = document.createElement('div');
+        var img = document.createElement('img');
+        img.src = slot.objectUrl;
+        img.alt = 'Attached photo preview';
+        figure.appendChild(img);
+        grid.appendChild(figure);
+      });
+      resultBox.appendChild(grid);
+    }
+
+    scrollToResult();
+  }
+
+  /* ─── Submit ─── */
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+
+    if (busy > 0) {
+      showError('Please wait for the photos to finish resizing before submitting.');
+      return;
+    }
+
+    if (totalBytes() > SAFE_TOTAL_BYTES) {
+      showError('The photos add up to more than Netlify will accept in one submission. Remove one photo or choose a smaller one.');
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'SENDING…';
+    resultBox.hidden = true;
+
+    // No Content-Type header: the browser sets the multipart boundary itself.
+    fetch('/', { method: 'POST', body: new FormData(form) })
+      .then(function (res) {
+        if (!res.ok) {
+          throw new Error('Netlify answered with status ' + res.status + '. If this is the first deploy with the form, try again once the deploy finishes.');
+        }
+        showSubmitted();
+      })
+      .catch(function (error) {
+        showError(error.message || 'The test submission did not go through.');
+      })
+      .then(function () {
+        updateSubmitState();
+      });
+  });
+})();
+</script>
+</body>
+</html>
