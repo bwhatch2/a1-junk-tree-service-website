@@ -426,6 +426,13 @@
 .review-badge-center { text-align: center; }
 .review-badge-center .romw-badge { display: inline-block; }
 .review-badge-card { margin-top: 0.75rem; }
+
+/* "See all reviews on Google" link under the reviews badge. */
+.review-badge-google-link { margin: 0.35rem 0 0; }
+.review-badge-google-link a { display: inline-block; color: #E8611A; font-weight: 600; text-decoration: underline; text-underline-offset: 0.2em; }
+.review-badge-google-link a:hover { text-decoration-thickness: 2px; }
+.trust-item.review-badge { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+@media (max-width: 768px) { .review-badge-google-link a { font-size: 0.9rem; } }
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -504,7 +511,8 @@
 </div>
 </section>
 <section class="trust-bar"><div class="container trust-grid">
-<div class="trust-item review-badge"><div data-token="83OedZT7RKBdR7xwSQoKz0YFaRUzpyScXoA0iRgW18uCT6MXdB" class="romw-badge"></div></div>
+<div class="trust-item review-badge"><div data-token="83OedZT7RKBdR7xwSQoKz0YFaRUzpyScXoA0iRgW18uCT6MXdB" class="romw-badge"></div>
+<p class="review-badge-google-link"><a href="https://www.google.com/search?q=A1+Junk+Removal+and+Tree+service&amp;num=10&amp;sca_esv=5e258db83c5b9e6b&amp;cs=0&amp;biw=1699&amp;bih=794&amp;sxsrf=AKL5yDj7wRGLxKPyFMr9PSvC5Yesc0D1Dg%3A1795281018947&amp;ei=etABa-KvOcXiyckPmLqg6QU&amp;uact=5&amp;oq=A1+Junk+Removal+and+Tree+service&amp;gs_lp=Egxnd3Mtd2l6LXNlcnAiIEExIEp1bmsgUmVtb3ZhbCBhbmQgVHJlZSBzZXJ2aWNlMgQQIxgnMggQABiABBi0BzIGEAAYFhgeMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyBRAAGO8FMgUQABjvBUiyFlCFBViMFHABeACQAQCYAWmgAZQFqgEDNi4xuAEDyAEA-AEBmAIIoALRBcICBxAAGB4YsAPCAg4QABiABBiKBRiGAxiwA8ICCBAAGO8FGLADwgIIEAAYgAQYogSYAwCIBgGQBgqSBwM0LjSgB982sgcDMy40uAfGBcIHBTItNy4xyAcrgAgB&amp;sclient=gws-wiz-serp#mpd=~7117086338612069452/customers/reviews" target="_blank" rel="noopener noreferrer">See all reviews on Google</a></p></div>
 <div class="trust-item"><svg fill="none" height="32" stroke="#E8611A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><line x1="12" x2="12" y1="2" y2="22"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg><div><p class="trust-label">40-60% Less</p><p class="trust-sub">Than National Companies</p></div></div>
 <div class="trust-item"><svg fill="none" height="32" stroke="#E8611A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><div><p class="trust-label">7 Days a Week</p><p class="trust-sub">Same-Day Available</p></div></div>
 <div class="trust-item"><svg fill="none" height="32" stroke="#E8611A" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg><div><p class="trust-label">Locally Owned</p><p class="trust-sub">Serving Omaha Metro</p></div></div>
@@ -789,5 +797,25 @@ We’ll clear all the leaves and debris from your gutters and downspouts, ensuri
   });
 })();
 </script>
-<script src="https://embed.localimpact.com/js/embedLoader.js?id=78c16186104b9036afa91900a2a9de69" type="text/javascript"></script></body>
+<script src="https://embed.localimpact.com/js/embedLoader.js?id=78c16186104b9036afa91900a2a9de69" type="text/javascript"></script>
+<script>
+/* Reviews badge: make the badge itself open the Google Business reviews page. */
+(function () {
+  var googleReviewsUrl = "https://www.google.com/search?q=A1+Junk+Removal+and+Tree+service&num=10&sca_esv=5e258db83c5b9e6b&cs=0&biw=1699&bih=794&sxsrf=AKL5yDj7wRGLxKPyFMr9PSvC5Yesc0D1Dg%3A1795281018947&ei=etABa-KvOcXiyckPmLqg6QU&uact=5&oq=A1+Junk+Removal+and+Tree+service&gs_lp=Egxnd3Mtd2l6LXNlcnAiIEExIEp1bmsgUmVtb3ZhbCBhbmQgVHJlZSBzZXJ2aWNlMgQQIxgnMggQABiABBi0BzIGEAAYFhgeMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyCxAAGIAEGIoFGIYDMgsQABiABBiKBRiGAzILEAAYgAQYigUYhgMyBRAAGO8FMgUQABjvBUiyFlCFBViMFHABeACQAQCYAWmgAZQFqgEDNi4xuAEDyAEA-AEBmAIIoALRBcICBxAAGB4YsAPCAg4QABiABBiKBRiGAxiwA8ICCBAAGO8FGLADwgIIEAAYgAQYogSYAwCIBgGQBgqSBwM0LjSgB982sgcDMy40uAfGBcIHBTItNy4xyAcrgAgB&sclient=gws-wiz-serp#mpd=~7117086338612069452/customers/reviews";
+  function fixBadgeLinks() {
+    var links = document.querySelectorAll(".romw-badge a");
+    for (var i = 0; i < links.length; i++) {
+      if (links[i].href !== googleReviewsUrl) {
+        links[i].href = googleReviewsUrl;
+        links[i].target = "_blank";
+        links[i].rel = "noopener noreferrer";
+      }
+    }
+  }
+  var runs = 0;
+  var timer = setInterval(function () { fixBadgeLinks(); if (++runs > 40) clearInterval(timer); }, 250);
+  document.addEventListener("DOMContentLoaded", fixBadgeLinks);
+})();
+</script>
+</body>
 </html>
