@@ -283,6 +283,7 @@
 .pricing-copy { font-size: 1.125rem; line-height: 1.75; text-wrap: pretty; }
 .pricing-copy p { margin-bottom: 1.5rem; }
 .pricing-copy .pricing-badges {
+  margin-bottom: 1.5rem;
   padding: 1.25rem 1.5rem;
   background: #f9fafb;
   border: 1px solid #e5e7eb;
@@ -322,6 +323,11 @@
 .pricing-cta-contact a:hover { color: #E8611A; }
 .pricing-cta-contact a:focus-visible { outline: 2px solid #E8611A; outline-offset: 4px; }
 @media (min-width: 1024px) { .pricing-hero .hero-title { font-size: 3.75rem; } }
+/* Local Impact reviews badge (loader script loaded once per page, before </body>). */
+.review-badge { margin: 0; }
+.review-badge-center { text-align: center; }
+.review-badge-center .romw-badge { display: inline-block; }
+.review-badge-card { margin-top: 0.75rem; }
 </style>
 </head>
 <body><a class="skip-to-main" href="#main-content">Skip to main content</a>
@@ -396,7 +402,7 @@
 </section>
 <section class="content-section"><div class="container"><div class="content-narrow pricing-copy">
 <p class="pricing-note">All prices on this website, and any estimate given over the phone or from photos, are estimates only. We can give you an exact price once we see your items in person. That&rsquo;s the price you pay.</p>
-<p class="pricing-badges">Free Estimates · 344 Google Reviews · 5.0 Star Average · 40-60% Less Than National Companies · 7 Days a Week · Same-Day Available · Locally Owned · Serving Omaha Metro</p>
+<div class="pricing-badges"><span>Free Estimates · 40-60% Less Than National Companies · 7 Days a Week · Same-Day Available · Locally Owned · Serving Omaha Metro</span><div class="review-badge review-badge-card"><div data-token="83OedZT7RKBdR7xwSQoKz0YFaRUzpyScXoA0iRgW18uCT6MXdB" class="romw-badge"></div></div></div>
 <h2 class="section-title">Small Jobs</h2>
 <ul class="pricing-list">
 <li>About half a pickup load, or one bulky item: $75 minimum</li>
@@ -610,5 +616,5 @@
   });
 })();
 </script>
-</body>
+<script src="https://embed.localimpact.com/js/embedLoader.js?id=78c16186104b9036afa91900a2a9de69" type="text/javascript"></script></body>
 </html>
